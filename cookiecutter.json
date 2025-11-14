@@ -1,0 +1,7 @@
+{
+    "project_name": "Meu Projeto",
+    "project_slug": "{{ cookiecutter.project_name.lower().replace(' ', '_') }}",
+    "author_name": "Seu Nome",
+    "email": "seuemail@exemplo.com",
+    "description": "Descrição do projeto"
+}
